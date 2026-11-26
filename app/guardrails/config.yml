@@ -1,0 +1,17 @@
+models:
+  - type: main
+    engine: openai
+    model: groq-rag
+    api_key_env_var: LITELLM_API_KEY
+    parameters:
+      base_url: http://localhost:4000/v1
+      temperature: 0.0
+
+rails:
+  input:
+    flows:
+      - self check input
+
+  output:
+    flows:
+      - self check output

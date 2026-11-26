@@ -1,0 +1,166 @@
+﻿# ==========================================
+# 1. Environment Variables & Credentials
+# ==========================================
+# Exclude all secret environment files across all subdirectories
+**/.env
+**/.env.*
+!**/.env.example
+!**/.env.template
+.env
+
+# API Keys, Certificates, and Tokens
+*.pem
+*.key
+*.crt
+*.cert
+*.pfx
+*.p12
+*.id_rsa
+*.id_ed25519
+
+# ==========================================
+# 2. Virtual Environments & Packages
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+bin/
+lib/
+include/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================================
+# 3. Python Bytecode & Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# 4. Testing, Linting & Type Checking
+# ==========================================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.nox/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.cache
+
+# ==========================================
+# 5. GenAI, Vector Databases & Data Stores
+# ==========================================
+# Local Vector Database Caches
+qdrant_storage/
+.qdrant/
+chroma_db/
+.chroma/
+faiss_index/
+.milvus/
+
+# SQLite & Local DBs
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+
+# Model Checkpoints & Data Dumps
+*.onnx
+*.bin
+*.safetensors
+*.pt
+*.pth
+data/processed/
+data/cache/
+storage/
+
+# ==========================================
+# 6. Evaluation, Observability & Logs
+# ==========================================
+.deepeval/
+.logfire/
+.langchain/
+.langsmith/
+.trulens/
+.ragas/
+.logfile
+*.log
+logs/
+*.log.*
+
+# ==========================================
+# 7. IDE, Editors & OS Metadata
+# ==========================================
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+.vscode
+# JetBrains (PyCharm, DataSpell)
+.idea/
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Linux / Vim / Emacs
+*~
+*.swp
+*.swo
+.#*
+#*#
+
+# ==========================================
+# 8. Container & Deployment Overrides
+# ==========================================
+docker-compose.override.yml
+.docker/
+
+DATA/
+processed_data/

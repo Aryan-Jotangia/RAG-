@@ -1,0 +1,13 @@
+
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.env
+.env.*
+infra/litellm/.env
+.deepeval/
+.logfire/
+.vscode/
+*.log
